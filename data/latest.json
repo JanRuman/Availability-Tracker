@@ -1,5 +1,5 @@
 {
-  "run_date": "2026-11-30",
+  "run_date": "2026-12-01",
   "source": "https://praga.at/apartmany/",
   "apartments": [
     {
@@ -1660,7 +1660,7 @@
         {
           "date": "2026-12-01",
           "status": "available",
-          "price_eur": 112,
+          "price_eur": null,
           "attempted_change": false
         },
         {
@@ -2559,6 +2559,192 @@
         },
         {
           "date": "2027-04-30",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-01",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-02",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-03",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-04",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-05",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-06",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-07",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-08",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-09",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-10",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-11",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-12",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-13",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-14",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-15",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-16",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-17",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-18",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-19",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-20",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-21",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-22",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-23",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-24",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-25",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-26",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-27",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-28",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-29",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-30",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-31",
           "status": "available",
           "price_eur": 104,
           "attempted_change": false
@@ -4223,7 +4409,7 @@
         {
           "date": "2026-12-01",
           "status": "available",
-          "price_eur": 144,
+          "price_eur": null,
           "attempted_change": false
         },
         {
@@ -5122,6 +5308,192 @@
         },
         {
           "date": "2027-04-30",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-01",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-02",
+          "status": "unavailable",
+          "price_eur": null,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-03",
+          "status": "unavailable",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-04",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-05",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-06",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-07",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-08",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-09",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-10",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-11",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-12",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-13",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-14",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-15",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-16",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-17",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-18",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-19",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-20",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-21",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-22",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-23",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-24",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-25",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-26",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-27",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-28",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-29",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-30",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-31",
           "status": "available",
           "price_eur": 104,
           "attempted_change": false
@@ -6786,7 +7158,7 @@
         {
           "date": "2026-12-01",
           "status": "unavailable",
-          "price_eur": 144,
+          "price_eur": null,
           "attempted_change": false
         },
         {
@@ -7685,6 +8057,192 @@
         },
         {
           "date": "2027-04-30",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-01",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-02",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-03",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-04",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-05",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-06",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-07",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-08",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-09",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-10",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-11",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-12",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-13",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-14",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-15",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-16",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-17",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-18",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-19",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-20",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-21",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-22",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-23",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-24",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-25",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-26",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-27",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-28",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-29",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-30",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-31",
           "status": "available",
           "price_eur": 104,
           "attempted_change": false
@@ -9349,7 +9907,7 @@
         {
           "date": "2026-12-01",
           "status": "available",
-          "price_eur": 144,
+          "price_eur": null,
           "attempted_change": false
         },
         {
@@ -10248,6 +10806,192 @@
         },
         {
           "date": "2027-04-30",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-01",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-02",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-03",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-04",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-05",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-06",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-07",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-08",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-09",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-10",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-11",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-12",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-13",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-14",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-15",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-16",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-17",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-18",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-19",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-20",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-21",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-22",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-23",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-24",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-25",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-26",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-27",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-28",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-29",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-30",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-31",
           "status": "available",
           "price_eur": 104,
           "attempted_change": false
@@ -11912,7 +12656,7 @@
         {
           "date": "2026-12-01",
           "status": "available",
-          "price_eur": 112,
+          "price_eur": null,
           "attempted_change": false
         },
         {
@@ -12811,6 +13555,192 @@
         },
         {
           "date": "2027-04-30",
+          "status": "available",
+          "price_eur": 92,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-01",
+          "status": "available",
+          "price_eur": 92,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-02",
+          "status": "available",
+          "price_eur": 92,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-03",
+          "status": "available",
+          "price_eur": 92,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-04",
+          "status": "available",
+          "price_eur": 92,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-05",
+          "status": "available",
+          "price_eur": 92,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-06",
+          "status": "available",
+          "price_eur": 92,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-07",
+          "status": "available",
+          "price_eur": 92,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-08",
+          "status": "available",
+          "price_eur": 92,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-09",
+          "status": "available",
+          "price_eur": 92,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-10",
+          "status": "available",
+          "price_eur": 92,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-11",
+          "status": "available",
+          "price_eur": 92,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-12",
+          "status": "available",
+          "price_eur": 92,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-13",
+          "status": "available",
+          "price_eur": 92,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-14",
+          "status": "available",
+          "price_eur": 92,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-15",
+          "status": "available",
+          "price_eur": 92,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-16",
+          "status": "available",
+          "price_eur": 92,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-17",
+          "status": "available",
+          "price_eur": 92,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-18",
+          "status": "available",
+          "price_eur": 92,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-19",
+          "status": "available",
+          "price_eur": 92,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-20",
+          "status": "available",
+          "price_eur": 92,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-21",
+          "status": "available",
+          "price_eur": 92,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-22",
+          "status": "available",
+          "price_eur": 92,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-23",
+          "status": "available",
+          "price_eur": 92,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-24",
+          "status": "available",
+          "price_eur": 92,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-25",
+          "status": "available",
+          "price_eur": 92,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-26",
+          "status": "available",
+          "price_eur": 92,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-27",
+          "status": "available",
+          "price_eur": 92,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-28",
+          "status": "available",
+          "price_eur": 92,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-29",
+          "status": "available",
+          "price_eur": 92,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-30",
+          "status": "available",
+          "price_eur": 92,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-31",
           "status": "available",
           "price_eur": 92,
           "attempted_change": false
@@ -14475,7 +15405,7 @@
         {
           "date": "2026-12-01",
           "status": "available",
-          "price_eur": 112,
+          "price_eur": null,
           "attempted_change": false
         },
         {
@@ -14624,26 +15554,26 @@
         },
         {
           "date": "2026-12-26",
-          "status": "unavailable",
-          "price_eur": null,
+          "status": "available",
+          "price_eur": 152,
           "attempted_change": false
         },
         {
           "date": "2026-12-27",
-          "status": "unavailable",
+          "status": "available",
           "price_eur": 152,
           "attempted_change": false
         },
         {
           "date": "2026-12-28",
-          "status": "unavailable",
+          "status": "available",
           "price_eur": 152,
           "attempted_change": false
         },
         {
           "date": "2026-12-29",
           "status": "unavailable",
-          "price_eur": 152,
+          "price_eur": null,
           "attempted_change": false
         },
         {
@@ -15374,6 +16304,192 @@
         },
         {
           "date": "2027-04-30",
+          "status": "available",
+          "price_eur": 92,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-01",
+          "status": "available",
+          "price_eur": 92,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-02",
+          "status": "available",
+          "price_eur": 92,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-03",
+          "status": "available",
+          "price_eur": 92,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-04",
+          "status": "available",
+          "price_eur": 92,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-05",
+          "status": "available",
+          "price_eur": 92,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-06",
+          "status": "available",
+          "price_eur": 92,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-07",
+          "status": "available",
+          "price_eur": 92,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-08",
+          "status": "available",
+          "price_eur": 92,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-09",
+          "status": "available",
+          "price_eur": 92,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-10",
+          "status": "available",
+          "price_eur": 92,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-11",
+          "status": "available",
+          "price_eur": 92,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-12",
+          "status": "available",
+          "price_eur": 92,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-13",
+          "status": "available",
+          "price_eur": 92,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-14",
+          "status": "available",
+          "price_eur": 92,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-15",
+          "status": "available",
+          "price_eur": 92,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-16",
+          "status": "available",
+          "price_eur": 92,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-17",
+          "status": "available",
+          "price_eur": 92,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-18",
+          "status": "available",
+          "price_eur": 92,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-19",
+          "status": "available",
+          "price_eur": 92,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-20",
+          "status": "available",
+          "price_eur": 92,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-21",
+          "status": "available",
+          "price_eur": 92,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-22",
+          "status": "available",
+          "price_eur": 92,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-23",
+          "status": "available",
+          "price_eur": 92,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-24",
+          "status": "available",
+          "price_eur": 92,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-25",
+          "status": "available",
+          "price_eur": 92,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-26",
+          "status": "available",
+          "price_eur": 92,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-27",
+          "status": "available",
+          "price_eur": 92,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-28",
+          "status": "available",
+          "price_eur": 92,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-29",
+          "status": "available",
+          "price_eur": 92,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-30",
+          "status": "available",
+          "price_eur": 92,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-31",
           "status": "available",
           "price_eur": 92,
           "attempted_change": false
@@ -17038,7 +18154,7 @@
         {
           "date": "2026-12-01",
           "status": "available",
-          "price_eur": 112,
+          "price_eur": null,
           "attempted_change": false
         },
         {
@@ -17937,6 +19053,192 @@
         },
         {
           "date": "2027-04-30",
+          "status": "available",
+          "price_eur": 92,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-01",
+          "status": "available",
+          "price_eur": 92,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-02",
+          "status": "available",
+          "price_eur": 92,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-03",
+          "status": "available",
+          "price_eur": 92,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-04",
+          "status": "available",
+          "price_eur": 92,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-05",
+          "status": "available",
+          "price_eur": 92,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-06",
+          "status": "available",
+          "price_eur": 92,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-07",
+          "status": "available",
+          "price_eur": 92,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-08",
+          "status": "available",
+          "price_eur": 92,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-09",
+          "status": "available",
+          "price_eur": 92,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-10",
+          "status": "available",
+          "price_eur": 92,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-11",
+          "status": "available",
+          "price_eur": 92,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-12",
+          "status": "available",
+          "price_eur": 92,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-13",
+          "status": "available",
+          "price_eur": 92,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-14",
+          "status": "available",
+          "price_eur": 92,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-15",
+          "status": "available",
+          "price_eur": 92,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-16",
+          "status": "available",
+          "price_eur": 92,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-17",
+          "status": "available",
+          "price_eur": 92,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-18",
+          "status": "available",
+          "price_eur": 92,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-19",
+          "status": "available",
+          "price_eur": 92,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-20",
+          "status": "available",
+          "price_eur": 92,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-21",
+          "status": "available",
+          "price_eur": 92,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-22",
+          "status": "available",
+          "price_eur": 92,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-23",
+          "status": "available",
+          "price_eur": 92,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-24",
+          "status": "available",
+          "price_eur": 92,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-25",
+          "status": "available",
+          "price_eur": 92,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-26",
+          "status": "available",
+          "price_eur": 92,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-27",
+          "status": "available",
+          "price_eur": 92,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-28",
+          "status": "available",
+          "price_eur": 92,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-29",
+          "status": "available",
+          "price_eur": 92,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-30",
+          "status": "available",
+          "price_eur": 92,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-31",
           "status": "available",
           "price_eur": 92,
           "attempted_change": false
@@ -19601,7 +20903,7 @@
         {
           "date": "2026-12-01",
           "status": "available",
-          "price_eur": 166,
+          "price_eur": null,
           "attempted_change": false
         },
         {
@@ -20500,6 +21802,192 @@
         },
         {
           "date": "2027-04-30",
+          "status": "available",
+          "price_eur": 126,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-01",
+          "status": "available",
+          "price_eur": 126,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-02",
+          "status": "available",
+          "price_eur": 126,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-03",
+          "status": "available",
+          "price_eur": 126,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-04",
+          "status": "available",
+          "price_eur": 126,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-05",
+          "status": "available",
+          "price_eur": 126,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-06",
+          "status": "available",
+          "price_eur": 126,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-07",
+          "status": "unavailable",
+          "price_eur": null,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-08",
+          "status": "unavailable",
+          "price_eur": 126,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-09",
+          "status": "unavailable",
+          "price_eur": 126,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-10",
+          "status": "available",
+          "price_eur": 126,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-11",
+          "status": "available",
+          "price_eur": 126,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-12",
+          "status": "available",
+          "price_eur": 126,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-13",
+          "status": "available",
+          "price_eur": 126,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-14",
+          "status": "available",
+          "price_eur": 126,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-15",
+          "status": "available",
+          "price_eur": 126,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-16",
+          "status": "available",
+          "price_eur": 126,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-17",
+          "status": "available",
+          "price_eur": 126,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-18",
+          "status": "available",
+          "price_eur": 126,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-19",
+          "status": "available",
+          "price_eur": 126,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-20",
+          "status": "available",
+          "price_eur": 126,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-21",
+          "status": "available",
+          "price_eur": 126,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-22",
+          "status": "available",
+          "price_eur": 126,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-23",
+          "status": "available",
+          "price_eur": 126,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-24",
+          "status": "available",
+          "price_eur": 126,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-25",
+          "status": "available",
+          "price_eur": 126,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-26",
+          "status": "available",
+          "price_eur": 126,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-27",
+          "status": "available",
+          "price_eur": 126,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-28",
+          "status": "available",
+          "price_eur": 126,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-29",
+          "status": "available",
+          "price_eur": 126,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-30",
+          "status": "available",
+          "price_eur": 126,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-31",
           "status": "available",
           "price_eur": 126,
           "attempted_change": false
@@ -22164,7 +23652,7 @@
         {
           "date": "2026-12-01",
           "status": "unavailable",
-          "price_eur": 144,
+          "price_eur": null,
           "attempted_change": false
         },
         {
@@ -23063,6 +24551,192 @@
         },
         {
           "date": "2027-04-30",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-01",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-02",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-03",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-04",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-05",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-06",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-07",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-08",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-09",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-10",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-11",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-12",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-13",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-14",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-15",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-16",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-17",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-18",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-19",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-20",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-21",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-22",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-23",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-24",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-25",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-26",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-27",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-28",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-29",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-30",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-31",
           "status": "available",
           "price_eur": 104,
           "attempted_change": false
@@ -24727,7 +26401,7 @@
         {
           "date": "2026-12-01",
           "status": "unavailable",
-          "price_eur": 144,
+          "price_eur": null,
           "attempted_change": false
         },
         {
@@ -25626,6 +27300,192 @@
         },
         {
           "date": "2027-04-30",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-01",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-02",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-03",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-04",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-05",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-06",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-07",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-08",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-09",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-10",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-11",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-12",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-13",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-14",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-15",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-16",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-17",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-18",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-19",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-20",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-21",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-22",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-23",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-24",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-25",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-26",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-27",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-28",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-29",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-30",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-31",
           "status": "available",
           "price_eur": 104,
           "attempted_change": false
@@ -27289,14 +29149,14 @@
         },
         {
           "date": "2026-12-01",
-          "status": "available",
-          "price_eur": 156,
+          "status": "unavailable",
+          "price_eur": null,
           "attempted_change": false
         },
         {
           "date": "2026-12-02",
           "status": "unavailable",
-          "price_eur": null,
+          "price_eur": 156,
           "attempted_change": false
         },
         {
@@ -28189,6 +30049,192 @@
         },
         {
           "date": "2027-04-30",
+          "status": "available",
+          "price_eur": 116,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-01",
+          "status": "available",
+          "price_eur": 116,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-02",
+          "status": "available",
+          "price_eur": 116,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-03",
+          "status": "available",
+          "price_eur": 116,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-04",
+          "status": "available",
+          "price_eur": 116,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-05",
+          "status": "available",
+          "price_eur": 116,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-06",
+          "status": "available",
+          "price_eur": 116,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-07",
+          "status": "available",
+          "price_eur": 116,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-08",
+          "status": "available",
+          "price_eur": 116,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-09",
+          "status": "available",
+          "price_eur": 116,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-10",
+          "status": "available",
+          "price_eur": 116,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-11",
+          "status": "available",
+          "price_eur": 116,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-12",
+          "status": "available",
+          "price_eur": 116,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-13",
+          "status": "available",
+          "price_eur": 116,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-14",
+          "status": "available",
+          "price_eur": 116,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-15",
+          "status": "available",
+          "price_eur": 116,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-16",
+          "status": "available",
+          "price_eur": 116,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-17",
+          "status": "available",
+          "price_eur": 116,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-18",
+          "status": "available",
+          "price_eur": 116,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-19",
+          "status": "available",
+          "price_eur": 116,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-20",
+          "status": "available",
+          "price_eur": 116,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-21",
+          "status": "available",
+          "price_eur": 116,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-22",
+          "status": "available",
+          "price_eur": 116,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-23",
+          "status": "available",
+          "price_eur": 116,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-24",
+          "status": "available",
+          "price_eur": 116,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-25",
+          "status": "available",
+          "price_eur": 116,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-26",
+          "status": "available",
+          "price_eur": 116,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-27",
+          "status": "available",
+          "price_eur": 116,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-28",
+          "status": "available",
+          "price_eur": 116,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-29",
+          "status": "available",
+          "price_eur": 116,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-30",
+          "status": "available",
+          "price_eur": 116,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-31",
           "status": "available",
           "price_eur": 116,
           "attempted_change": false
@@ -29853,7 +31899,7 @@
         {
           "date": "2026-12-01",
           "status": "unavailable",
-          "price_eur": 144,
+          "price_eur": null,
           "attempted_change": false
         },
         {
@@ -30752,6 +32798,192 @@
         },
         {
           "date": "2027-04-30",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-01",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-02",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-03",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-04",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-05",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-06",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-07",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-08",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-09",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-10",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-11",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-12",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-13",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-14",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-15",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-16",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-17",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-18",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-19",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-20",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-21",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-22",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-23",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-24",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-25",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-26",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-27",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-28",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-29",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-30",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-31",
           "status": "available",
           "price_eur": 104,
           "attempted_change": false
@@ -32416,7 +34648,7 @@
         {
           "date": "2026-12-01",
           "status": "unavailable",
-          "price_eur": 175,
+          "price_eur": null,
           "attempted_change": false
         },
         {
@@ -33315,6 +35547,192 @@
         },
         {
           "date": "2027-04-30",
+          "status": "available",
+          "price_eur": 145,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-01",
+          "status": "available",
+          "price_eur": 145,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-02",
+          "status": "available",
+          "price_eur": 145,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-03",
+          "status": "available",
+          "price_eur": 145,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-04",
+          "status": "available",
+          "price_eur": 145,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-05",
+          "status": "available",
+          "price_eur": 145,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-06",
+          "status": "available",
+          "price_eur": 145,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-07",
+          "status": "available",
+          "price_eur": 145,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-08",
+          "status": "available",
+          "price_eur": 145,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-09",
+          "status": "available",
+          "price_eur": 145,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-10",
+          "status": "available",
+          "price_eur": 145,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-11",
+          "status": "available",
+          "price_eur": 145,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-12",
+          "status": "available",
+          "price_eur": 145,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-13",
+          "status": "available",
+          "price_eur": 145,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-14",
+          "status": "available",
+          "price_eur": 145,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-15",
+          "status": "available",
+          "price_eur": 145,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-16",
+          "status": "available",
+          "price_eur": 145,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-17",
+          "status": "available",
+          "price_eur": 145,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-18",
+          "status": "available",
+          "price_eur": 145,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-19",
+          "status": "available",
+          "price_eur": 145,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-20",
+          "status": "available",
+          "price_eur": 145,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-21",
+          "status": "available",
+          "price_eur": 145,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-22",
+          "status": "available",
+          "price_eur": 145,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-23",
+          "status": "available",
+          "price_eur": 145,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-24",
+          "status": "available",
+          "price_eur": 145,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-25",
+          "status": "available",
+          "price_eur": 145,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-26",
+          "status": "available",
+          "price_eur": 145,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-27",
+          "status": "available",
+          "price_eur": 145,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-28",
+          "status": "available",
+          "price_eur": 145,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-29",
+          "status": "available",
+          "price_eur": 145,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-30",
+          "status": "available",
+          "price_eur": 145,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-31",
           "status": "available",
           "price_eur": 145,
           "attempted_change": false
@@ -34979,7 +37397,7 @@
         {
           "date": "2026-12-01",
           "status": "unavailable",
-          "price_eur": 144,
+          "price_eur": null,
           "attempted_change": false
         },
         {
@@ -35878,6 +38296,192 @@
         },
         {
           "date": "2027-04-30",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-01",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-02",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-03",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-04",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-05",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-06",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-07",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-08",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-09",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-10",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-11",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-12",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-13",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-14",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-15",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-16",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-17",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-18",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-19",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-20",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-21",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-22",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-23",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-24",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-25",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-26",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-27",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-28",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-29",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-30",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-31",
           "status": "available",
           "price_eur": 104,
           "attempted_change": false
@@ -37542,7 +40146,7 @@
         {
           "date": "2026-12-01",
           "status": "available",
-          "price_eur": 156,
+          "price_eur": null,
           "attempted_change": false
         },
         {
@@ -38441,6 +41045,192 @@
         },
         {
           "date": "2027-04-30",
+          "status": "available",
+          "price_eur": 116,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-01",
+          "status": "available",
+          "price_eur": 116,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-02",
+          "status": "available",
+          "price_eur": 116,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-03",
+          "status": "available",
+          "price_eur": 116,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-04",
+          "status": "available",
+          "price_eur": 116,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-05",
+          "status": "available",
+          "price_eur": 116,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-06",
+          "status": "available",
+          "price_eur": 116,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-07",
+          "status": "available",
+          "price_eur": 116,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-08",
+          "status": "available",
+          "price_eur": 116,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-09",
+          "status": "available",
+          "price_eur": 116,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-10",
+          "status": "available",
+          "price_eur": 116,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-11",
+          "status": "available",
+          "price_eur": 116,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-12",
+          "status": "available",
+          "price_eur": 116,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-13",
+          "status": "available",
+          "price_eur": 116,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-14",
+          "status": "available",
+          "price_eur": 116,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-15",
+          "status": "available",
+          "price_eur": 116,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-16",
+          "status": "available",
+          "price_eur": 116,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-17",
+          "status": "available",
+          "price_eur": 116,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-18",
+          "status": "available",
+          "price_eur": 116,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-19",
+          "status": "available",
+          "price_eur": 116,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-20",
+          "status": "available",
+          "price_eur": 116,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-21",
+          "status": "available",
+          "price_eur": 116,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-22",
+          "status": "available",
+          "price_eur": 116,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-23",
+          "status": "available",
+          "price_eur": 116,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-24",
+          "status": "available",
+          "price_eur": 116,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-25",
+          "status": "available",
+          "price_eur": 116,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-26",
+          "status": "available",
+          "price_eur": 116,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-27",
+          "status": "available",
+          "price_eur": 116,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-28",
+          "status": "available",
+          "price_eur": 116,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-29",
+          "status": "available",
+          "price_eur": 116,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-30",
+          "status": "available",
+          "price_eur": 116,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-31",
           "status": "available",
           "price_eur": 116,
           "attempted_change": false
@@ -40105,7 +42895,7 @@
         {
           "date": "2026-12-01",
           "status": "available",
-          "price_eur": 144,
+          "price_eur": null,
           "attempted_change": false
         },
         {
@@ -41004,6 +43794,192 @@
         },
         {
           "date": "2027-04-30",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-01",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-02",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-03",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-04",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-05",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-06",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-07",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-08",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-09",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-10",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-11",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-12",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-13",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-14",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-15",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-16",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-17",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-18",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-19",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-20",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-21",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-22",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-23",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-24",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-25",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-26",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-27",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-28",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-29",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-30",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-31",
           "status": "available",
           "price_eur": 104,
           "attempted_change": false
@@ -42668,7 +45644,7 @@
         {
           "date": "2026-12-01",
           "status": "unavailable",
-          "price_eur": 220,
+          "price_eur": null,
           "attempted_change": false
         },
         {
@@ -43567,6 +46543,192 @@
         },
         {
           "date": "2027-04-30",
+          "status": "available",
+          "price_eur": 190,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-01",
+          "status": "available",
+          "price_eur": 190,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-02",
+          "status": "available",
+          "price_eur": 190,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-03",
+          "status": "available",
+          "price_eur": 190,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-04",
+          "status": "available",
+          "price_eur": 190,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-05",
+          "status": "available",
+          "price_eur": 190,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-06",
+          "status": "available",
+          "price_eur": 190,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-07",
+          "status": "available",
+          "price_eur": 190,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-08",
+          "status": "available",
+          "price_eur": 190,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-09",
+          "status": "available",
+          "price_eur": 190,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-10",
+          "status": "available",
+          "price_eur": 190,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-11",
+          "status": "available",
+          "price_eur": 190,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-12",
+          "status": "available",
+          "price_eur": 190,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-13",
+          "status": "available",
+          "price_eur": 190,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-14",
+          "status": "available",
+          "price_eur": 190,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-15",
+          "status": "available",
+          "price_eur": 190,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-16",
+          "status": "available",
+          "price_eur": 190,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-17",
+          "status": "available",
+          "price_eur": 190,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-18",
+          "status": "available",
+          "price_eur": 190,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-19",
+          "status": "available",
+          "price_eur": 190,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-20",
+          "status": "available",
+          "price_eur": 190,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-21",
+          "status": "available",
+          "price_eur": 190,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-22",
+          "status": "available",
+          "price_eur": 190,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-23",
+          "status": "available",
+          "price_eur": 190,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-24",
+          "status": "available",
+          "price_eur": 190,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-25",
+          "status": "available",
+          "price_eur": 190,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-26",
+          "status": "available",
+          "price_eur": 190,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-27",
+          "status": "available",
+          "price_eur": 190,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-28",
+          "status": "available",
+          "price_eur": 190,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-29",
+          "status": "available",
+          "price_eur": 190,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-30",
+          "status": "available",
+          "price_eur": 190,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-31",
           "status": "available",
           "price_eur": 190,
           "attempted_change": false
@@ -45231,7 +48393,7 @@
         {
           "date": "2026-12-01",
           "status": "available",
-          "price_eur": 175,
+          "price_eur": null,
           "attempted_change": false
         },
         {
@@ -46130,6 +49292,192 @@
         },
         {
           "date": "2027-04-30",
+          "status": "available",
+          "price_eur": 145,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-01",
+          "status": "available",
+          "price_eur": 145,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-02",
+          "status": "available",
+          "price_eur": 145,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-03",
+          "status": "available",
+          "price_eur": 145,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-04",
+          "status": "available",
+          "price_eur": 145,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-05",
+          "status": "available",
+          "price_eur": 145,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-06",
+          "status": "available",
+          "price_eur": 145,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-07",
+          "status": "available",
+          "price_eur": 145,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-08",
+          "status": "available",
+          "price_eur": 145,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-09",
+          "status": "available",
+          "price_eur": 145,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-10",
+          "status": "available",
+          "price_eur": 145,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-11",
+          "status": "available",
+          "price_eur": 145,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-12",
+          "status": "available",
+          "price_eur": 145,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-13",
+          "status": "available",
+          "price_eur": 145,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-14",
+          "status": "available",
+          "price_eur": 145,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-15",
+          "status": "available",
+          "price_eur": 145,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-16",
+          "status": "available",
+          "price_eur": 145,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-17",
+          "status": "available",
+          "price_eur": 145,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-18",
+          "status": "available",
+          "price_eur": 145,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-19",
+          "status": "available",
+          "price_eur": 145,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-20",
+          "status": "available",
+          "price_eur": 145,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-21",
+          "status": "available",
+          "price_eur": 145,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-22",
+          "status": "available",
+          "price_eur": 145,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-23",
+          "status": "available",
+          "price_eur": 145,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-24",
+          "status": "available",
+          "price_eur": 145,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-25",
+          "status": "available",
+          "price_eur": 145,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-26",
+          "status": "available",
+          "price_eur": 145,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-27",
+          "status": "available",
+          "price_eur": 145,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-28",
+          "status": "available",
+          "price_eur": 145,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-29",
+          "status": "available",
+          "price_eur": 145,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-30",
+          "status": "available",
+          "price_eur": 145,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-31",
           "status": "available",
           "price_eur": 145,
           "attempted_change": false
@@ -47794,7 +51142,7 @@
         {
           "date": "2026-12-01",
           "status": "available",
-          "price_eur": 144,
+          "price_eur": null,
           "attempted_change": false
         },
         {
@@ -48693,6 +52041,192 @@
         },
         {
           "date": "2027-04-30",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-01",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-02",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-03",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-04",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-05",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-06",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-07",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-08",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-09",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-10",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-11",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-12",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-13",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-14",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-15",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-16",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-17",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-18",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-19",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-20",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-21",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-22",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-23",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-24",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-25",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-26",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-27",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-28",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-29",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-30",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-31",
           "status": "available",
           "price_eur": 104,
           "attempted_change": false
@@ -50357,7 +53891,7 @@
         {
           "date": "2026-12-01",
           "status": "available",
-          "price_eur": 144,
+          "price_eur": null,
           "attempted_change": false
         },
         {
@@ -51256,6 +54790,192 @@
         },
         {
           "date": "2027-04-30",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-01",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-02",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-03",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-04",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-05",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-06",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-07",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-08",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-09",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-10",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-11",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-12",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-13",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-14",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-15",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-16",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-17",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-18",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-19",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-20",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-21",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-22",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-23",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-24",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-25",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-26",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-27",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-28",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-29",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-30",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-31",
           "status": "available",
           "price_eur": 104,
           "attempted_change": false
@@ -52920,7 +56640,7 @@
         {
           "date": "2026-12-01",
           "status": "available",
-          "price_eur": 144,
+          "price_eur": null,
           "attempted_change": false
         },
         {
@@ -53819,6 +57539,192 @@
         },
         {
           "date": "2027-04-30",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-01",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-02",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-03",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-04",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-05",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-06",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-07",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-08",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-09",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-10",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-11",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-12",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-13",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-14",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-15",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-16",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-17",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-18",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-19",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-20",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-21",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-22",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-23",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-24",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-25",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-26",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-27",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-28",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-29",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-30",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-31",
           "status": "available",
           "price_eur": 104,
           "attempted_change": false
@@ -54930,14 +58836,14 @@
         },
         {
           "date": "2026-12-01",
-          "status": "available",
-          "price_eur": 144,
+          "status": "unavailable",
+          "price_eur": null,
           "attempted_change": false
         },
         {
           "date": "2026-12-02",
           "status": "unavailable",
-          "price_eur": null,
+          "price_eur": 144,
           "attempted_change": false
         },
         {
@@ -55830,6 +59736,192 @@
         },
         {
           "date": "2027-04-30",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-01",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-02",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-03",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-04",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-05",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-06",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-07",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-08",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-09",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-10",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-11",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-12",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-13",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-14",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-15",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-16",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-17",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-18",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-19",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-20",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-21",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-22",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-23",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-24",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-25",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-26",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-27",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-28",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-29",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-30",
+          "status": "available",
+          "price_eur": 104,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-31",
           "status": "available",
           "price_eur": 104,
           "attempted_change": false
@@ -57494,7 +61586,7 @@
         {
           "date": "2026-12-01",
           "status": "available",
-          "price_eur": 175,
+          "price_eur": null,
           "attempted_change": false
         },
         {
@@ -58393,6 +62485,192 @@
         },
         {
           "date": "2027-04-30",
+          "status": "available",
+          "price_eur": 145,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-01",
+          "status": "available",
+          "price_eur": 145,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-02",
+          "status": "available",
+          "price_eur": 145,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-03",
+          "status": "available",
+          "price_eur": 145,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-04",
+          "status": "available",
+          "price_eur": 145,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-05",
+          "status": "available",
+          "price_eur": 145,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-06",
+          "status": "unavailable",
+          "price_eur": null,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-07",
+          "status": "unavailable",
+          "price_eur": 145,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-08",
+          "status": "available",
+          "price_eur": 145,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-09",
+          "status": "available",
+          "price_eur": 145,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-10",
+          "status": "available",
+          "price_eur": 145,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-11",
+          "status": "available",
+          "price_eur": 145,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-12",
+          "status": "available",
+          "price_eur": 145,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-13",
+          "status": "available",
+          "price_eur": 145,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-14",
+          "status": "available",
+          "price_eur": 145,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-15",
+          "status": "available",
+          "price_eur": 145,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-16",
+          "status": "available",
+          "price_eur": 145,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-17",
+          "status": "available",
+          "price_eur": 145,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-18",
+          "status": "available",
+          "price_eur": 145,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-19",
+          "status": "available",
+          "price_eur": 145,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-20",
+          "status": "available",
+          "price_eur": 145,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-21",
+          "status": "available",
+          "price_eur": 145,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-22",
+          "status": "available",
+          "price_eur": 145,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-23",
+          "status": "available",
+          "price_eur": 145,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-24",
+          "status": "available",
+          "price_eur": 145,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-25",
+          "status": "available",
+          "price_eur": 145,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-26",
+          "status": "available",
+          "price_eur": 145,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-27",
+          "status": "available",
+          "price_eur": 145,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-28",
+          "status": "available",
+          "price_eur": 145,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-29",
+          "status": "available",
+          "price_eur": 145,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-30",
+          "status": "available",
+          "price_eur": 145,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-31",
           "status": "available",
           "price_eur": 145,
           "attempted_change": false
@@ -60057,7 +64335,7 @@
         {
           "date": "2026-12-01",
           "status": "available",
-          "price_eur": 220,
+          "price_eur": null,
           "attempted_change": false
         },
         {
@@ -60956,6 +65234,192 @@
         },
         {
           "date": "2027-04-30",
+          "status": "available",
+          "price_eur": 190,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-01",
+          "status": "available",
+          "price_eur": 190,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-02",
+          "status": "available",
+          "price_eur": 190,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-03",
+          "status": "available",
+          "price_eur": 190,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-04",
+          "status": "available",
+          "price_eur": 190,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-05",
+          "status": "available",
+          "price_eur": 190,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-06",
+          "status": "available",
+          "price_eur": 190,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-07",
+          "status": "available",
+          "price_eur": 190,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-08",
+          "status": "available",
+          "price_eur": 190,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-09",
+          "status": "available",
+          "price_eur": 190,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-10",
+          "status": "available",
+          "price_eur": 190,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-11",
+          "status": "available",
+          "price_eur": 190,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-12",
+          "status": "available",
+          "price_eur": 190,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-13",
+          "status": "available",
+          "price_eur": 190,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-14",
+          "status": "available",
+          "price_eur": 190,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-15",
+          "status": "available",
+          "price_eur": 190,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-16",
+          "status": "available",
+          "price_eur": 190,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-17",
+          "status": "available",
+          "price_eur": 190,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-18",
+          "status": "available",
+          "price_eur": 190,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-19",
+          "status": "available",
+          "price_eur": 190,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-20",
+          "status": "available",
+          "price_eur": 190,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-21",
+          "status": "available",
+          "price_eur": 190,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-22",
+          "status": "available",
+          "price_eur": 190,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-23",
+          "status": "available",
+          "price_eur": 190,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-24",
+          "status": "available",
+          "price_eur": 190,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-25",
+          "status": "available",
+          "price_eur": 190,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-26",
+          "status": "available",
+          "price_eur": 190,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-27",
+          "status": "available",
+          "price_eur": 190,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-28",
+          "status": "available",
+          "price_eur": 190,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-29",
+          "status": "available",
+          "price_eur": 190,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-30",
+          "status": "available",
+          "price_eur": 190,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-31",
           "status": "available",
           "price_eur": 190,
           "attempted_change": false
@@ -62620,7 +67084,7 @@
         {
           "date": "2026-12-01",
           "status": "available",
-          "price_eur": 112,
+          "price_eur": null,
           "attempted_change": false
         },
         {
@@ -63520,6 +67984,192 @@
         {
           "date": "2027-04-30",
           "status": "available",
+          "price_eur": 92,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-01",
+          "status": "available",
+          "price_eur": 92,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-02",
+          "status": "available",
+          "price_eur": 92,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-03",
+          "status": "available",
+          "price_eur": 92,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-04",
+          "status": "available",
+          "price_eur": 92,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-05",
+          "status": "available",
+          "price_eur": 92,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-06",
+          "status": "available",
+          "price_eur": 92,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-07",
+          "status": "available",
+          "price_eur": 92,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-08",
+          "status": "available",
+          "price_eur": 92,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-09",
+          "status": "available",
+          "price_eur": 92,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-10",
+          "status": "available",
+          "price_eur": 92,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-11",
+          "status": "available",
+          "price_eur": 92,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-12",
+          "status": "available",
+          "price_eur": 92,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-13",
+          "status": "available",
+          "price_eur": 92,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-14",
+          "status": "available",
+          "price_eur": 92,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-15",
+          "status": "available",
+          "price_eur": 92,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-16",
+          "status": "available",
+          "price_eur": 92,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-17",
+          "status": "available",
+          "price_eur": 92,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-18",
+          "status": "available",
+          "price_eur": 92,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-19",
+          "status": "available",
+          "price_eur": 92,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-20",
+          "status": "available",
+          "price_eur": 92,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-21",
+          "status": "available",
+          "price_eur": 92,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-22",
+          "status": "available",
+          "price_eur": 92,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-23",
+          "status": "available",
+          "price_eur": 92,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-24",
+          "status": "available",
+          "price_eur": 92,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-25",
+          "status": "available",
+          "price_eur": 92,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-26",
+          "status": "available",
+          "price_eur": 92,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-27",
+          "status": "available",
+          "price_eur": 92,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-28",
+          "status": "available",
+          "price_eur": 92,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-29",
+          "status": "unavailable",
+          "price_eur": null,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-30",
+          "status": "unavailable",
+          "price_eur": 92,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-31",
+          "status": "unavailable",
           "price_eur": 92,
           "attempted_change": false
         }
@@ -77265,8 +81915,8 @@
         },
         {
           "date": "2026-12-01",
-          "status": "available",
-          "price_eur": 100,
+          "status": "unavailable",
+          "price_eur": null,
           "attempted_change": false
         },
         {
@@ -78165,6 +82815,192 @@
         },
         {
           "date": "2027-04-30",
+          "status": "available",
+          "price_eur": 0,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-01",
+          "status": "available",
+          "price_eur": 0,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-02",
+          "status": "available",
+          "price_eur": 0,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-03",
+          "status": "available",
+          "price_eur": 0,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-04",
+          "status": "available",
+          "price_eur": 0,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-05",
+          "status": "available",
+          "price_eur": 0,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-06",
+          "status": "available",
+          "price_eur": 0,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-07",
+          "status": "available",
+          "price_eur": 0,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-08",
+          "status": "available",
+          "price_eur": 0,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-09",
+          "status": "available",
+          "price_eur": 0,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-10",
+          "status": "available",
+          "price_eur": 0,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-11",
+          "status": "available",
+          "price_eur": 0,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-12",
+          "status": "available",
+          "price_eur": 0,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-13",
+          "status": "available",
+          "price_eur": 0,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-14",
+          "status": "available",
+          "price_eur": 0,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-15",
+          "status": "available",
+          "price_eur": 0,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-16",
+          "status": "available",
+          "price_eur": 0,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-17",
+          "status": "available",
+          "price_eur": 0,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-18",
+          "status": "available",
+          "price_eur": 0,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-19",
+          "status": "available",
+          "price_eur": 0,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-20",
+          "status": "available",
+          "price_eur": 0,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-21",
+          "status": "available",
+          "price_eur": 0,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-22",
+          "status": "available",
+          "price_eur": 0,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-23",
+          "status": "available",
+          "price_eur": 0,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-24",
+          "status": "available",
+          "price_eur": 0,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-25",
+          "status": "available",
+          "price_eur": 0,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-26",
+          "status": "available",
+          "price_eur": 0,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-27",
+          "status": "available",
+          "price_eur": 0,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-28",
+          "status": "available",
+          "price_eur": 0,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-29",
+          "status": "available",
+          "price_eur": 0,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-30",
+          "status": "available",
+          "price_eur": 0,
+          "attempted_change": false
+        },
+        {
+          "date": "2027-05-31",
           "status": "available",
           "price_eur": 0,
           "attempted_change": false
