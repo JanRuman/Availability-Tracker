@@ -34857,38 +34857,38 @@
         },
         {
           "date": "2027-01-05",
-          "status": "unavailable",
+          "status": "available",
           "price_eur": 215,
           "attempted_change": false
         },
         {
           "date": "2027-01-06",
-          "status": "unavailable",
+          "status": "available",
           "price_eur": 215,
           "attempted_change": false
         },
         {
           "date": "2027-01-07",
-          "status": "unavailable",
+          "status": "available",
           "price_eur": 215,
           "attempted_change": false
         },
         {
           "date": "2027-01-08",
-          "status": "unavailable",
+          "status": "available",
           "price_eur": 175,
           "attempted_change": false
         },
         {
           "date": "2027-01-09",
-          "status": "unavailable",
+          "status": "available",
           "price_eur": 175,
           "attempted_change": false
         },
         {
           "date": "2027-01-10",
           "status": "unavailable",
-          "price_eur": 175,
+          "price_eur": null,
           "attempted_change": false
         },
         {
@@ -54100,31 +54100,31 @@
         },
         {
           "date": "2027-01-05",
-          "status": "unavailable",
-          "price_eur": null,
+          "status": "available",
+          "price_eur": 164,
           "attempted_change": false
         },
         {
           "date": "2027-01-06",
-          "status": "unavailable",
+          "status": "available",
           "price_eur": 164,
           "attempted_change": false
         },
         {
           "date": "2027-01-07",
-          "status": "unavailable",
+          "status": "available",
           "price_eur": 164,
           "attempted_change": false
         },
         {
           "date": "2027-01-08",
-          "status": "unavailable",
+          "status": "available",
           "price_eur": 144,
           "attempted_change": false
         },
         {
           "date": "2027-01-09",
-          "status": "unavailable",
+          "status": "available",
           "price_eur": 144,
           "attempted_change": false
         },
