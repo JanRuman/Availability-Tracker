@@ -1,5 +1,5 @@
 {
-  "run_date": "2026-12-13",
+  "run_date": "2026-12-14",
   "source": "https://praga.at/apartmany/",
   "apartments": [
     {
@@ -1738,7 +1738,7 @@
         {
           "date": "2026-12-14",
           "status": "unavailable",
-          "price_eur": 112,
+          "price_eur": null,
           "attempted_change": false
         },
         {
@@ -4487,7 +4487,7 @@
         {
           "date": "2026-12-14",
           "status": "available",
-          "price_eur": 144,
+          "price_eur": null,
           "attempted_change": false
         },
         {
@@ -7236,7 +7236,7 @@
         {
           "date": "2026-12-14",
           "status": "available",
-          "price_eur": 144,
+          "price_eur": null,
           "attempted_change": false
         },
         {
@@ -9985,7 +9985,7 @@
         {
           "date": "2026-12-14",
           "status": "unavailable",
-          "price_eur": 144,
+          "price_eur": null,
           "attempted_change": false
         },
         {
@@ -12734,7 +12734,7 @@
         {
           "date": "2026-12-14",
           "status": "available",
-          "price_eur": 112,
+          "price_eur": null,
           "attempted_change": false
         },
         {
@@ -15483,7 +15483,7 @@
         {
           "date": "2026-12-14",
           "status": "available",
-          "price_eur": 112,
+          "price_eur": null,
           "attempted_change": false
         },
         {
@@ -18232,7 +18232,7 @@
         {
           "date": "2026-12-14",
           "status": "unavailable",
-          "price_eur": 112,
+          "price_eur": null,
           "attempted_change": false
         },
         {
@@ -18327,26 +18327,26 @@
         },
         {
           "date": "2026-12-30",
-          "status": "available",
+          "status": "unavailable",
           "price_eur": 172,
           "attempted_change": false
         },
         {
           "date": "2026-12-31",
-          "status": "available",
+          "status": "unavailable",
           "price_eur": 172,
           "attempted_change": false
         },
         {
           "date": "2027-01-01",
-          "status": "available",
+          "status": "unavailable",
           "price_eur": 172,
           "attempted_change": false
         },
         {
           "date": "2027-01-02",
           "status": "unavailable",
-          "price_eur": null,
+          "price_eur": 172,
           "attempted_change": false
         },
         {
@@ -20981,7 +20981,7 @@
         {
           "date": "2026-12-14",
           "status": "available",
-          "price_eur": 166,
+          "price_eur": null,
           "attempted_change": false
         },
         {
@@ -23730,7 +23730,7 @@
         {
           "date": "2026-12-14",
           "status": "available",
-          "price_eur": 144,
+          "price_eur": null,
           "attempted_change": false
         },
         {
@@ -26479,7 +26479,7 @@
         {
           "date": "2026-12-14",
           "status": "available",
-          "price_eur": 144,
+          "price_eur": null,
           "attempted_change": false
         },
         {
@@ -29228,7 +29228,7 @@
         {
           "date": "2026-12-14",
           "status": "available",
-          "price_eur": 156,
+          "price_eur": null,
           "attempted_change": false
         },
         {
@@ -31977,7 +31977,7 @@
         {
           "date": "2026-12-14",
           "status": "available",
-          "price_eur": 144,
+          "price_eur": null,
           "attempted_change": false
         },
         {
@@ -34726,7 +34726,7 @@
         {
           "date": "2026-12-14",
           "status": "available",
-          "price_eur": 175,
+          "price_eur": null,
           "attempted_change": false
         },
         {
@@ -37475,7 +37475,7 @@
         {
           "date": "2026-12-14",
           "status": "available",
-          "price_eur": 144,
+          "price_eur": null,
           "attempted_change": false
         },
         {
@@ -40224,7 +40224,7 @@
         {
           "date": "2026-12-14",
           "status": "available",
-          "price_eur": 156,
+          "price_eur": null,
           "attempted_change": false
         },
         {
@@ -42973,7 +42973,7 @@
         {
           "date": "2026-12-14",
           "status": "available",
-          "price_eur": 144,
+          "price_eur": null,
           "attempted_change": false
         },
         {
@@ -45722,7 +45722,7 @@
         {
           "date": "2026-12-14",
           "status": "unavailable",
-          "price_eur": 220,
+          "price_eur": null,
           "attempted_change": false
         },
         {
@@ -48466,12 +48466,12 @@
           "date": "2026-12-13",
           "status": "unavailable",
           "price_eur": null,
-          "attempted_change": false
+          "attempted_change": true
         },
         {
           "date": "2026-12-14",
           "status": "available",
-          "price_eur": 175,
+          "price_eur": null,
           "attempted_change": false
         },
         {
@@ -51220,7 +51220,7 @@
         {
           "date": "2026-12-14",
           "status": "available",
-          "price_eur": 144,
+          "price_eur": null,
           "attempted_change": false
         },
         {
@@ -53969,7 +53969,7 @@
         {
           "date": "2026-12-14",
           "status": "available",
-          "price_eur": 144,
+          "price_eur": null,
           "attempted_change": false
         },
         {
@@ -56718,7 +56718,7 @@
         {
           "date": "2026-12-14",
           "status": "available",
-          "price_eur": 144,
+          "price_eur": null,
           "attempted_change": false
         },
         {
@@ -58915,7 +58915,7 @@
         {
           "date": "2026-12-14",
           "status": "available",
-          "price_eur": 144,
+          "price_eur": null,
           "attempted_change": false
         },
         {
@@ -61664,7 +61664,7 @@
         {
           "date": "2026-12-14",
           "status": "available",
-          "price_eur": 175,
+          "price_eur": null,
           "attempted_change": false
         },
         {
@@ -64413,7 +64413,7 @@
         {
           "date": "2026-12-14",
           "status": "available",
-          "price_eur": 220,
+          "price_eur": null,
           "attempted_change": false
         },
         {
@@ -67162,7 +67162,7 @@
         {
           "date": "2026-12-14",
           "status": "available",
-          "price_eur": 112,
+          "price_eur": null,
           "attempted_change": false
         },
         {
@@ -81994,7 +81994,7 @@
         {
           "date": "2026-12-14",
           "status": "available",
-          "price_eur": 100,
+          "price_eur": null,
           "attempted_change": false
         },
         {
@@ -82029,7 +82029,7 @@
         },
         {
           "date": "2026-12-20",
-          "status": "available",
+          "status": "unavailable",
           "price_eur": 100,
           "attempted_change": false
         },
