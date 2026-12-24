@@ -37,7 +37,18 @@ jobs:
           SMTP_USER: ${{ secrets.SMTP_USER }}
           SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
         run: |
-          python -m scrape.run
+          # praga.at sometimes answers 429 to GitHub's shared runner IPs; the HTTP
+          # client already backs off, so this retries the whole scrape as a last resort.
+          for i in 1 2 3; do
+            if python -m scrape.run; then
+              exit 0
+            fi
+            echo "Scrape attempt $i failed"
+            if [ "$i" -lt 3 ]; then
+              sleep 120
+            fi
+          done
+          exit 1
 
       - name: Commit updated snapshots
         run: |
