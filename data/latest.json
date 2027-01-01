@@ -1,5 +1,5 @@
 {
-  "run_date": "2026-12-31",
+  "run_date": "2027-01-01",
   "source": "https://praga.at/apartmany/",
   "apartments": [
     {
@@ -16490,14 +16490,14 @@
         },
         {
           "date": "2027-01-01",
-          "status": "available",
-          "price_eur": 172,
+          "status": "unavailable",
+          "price_eur": null,
           "attempted_change": false
         },
         {
           "date": "2027-01-02",
           "status": "unavailable",
-          "price_eur": null,
+          "price_eur": 172,
           "attempted_change": false
         },
         {
@@ -57496,14 +57496,14 @@
         },
         {
           "date": "2027-01-01",
-          "status": "available",
-          "price_eur": 184,
+          "status": "unavailable",
+          "price_eur": null,
           "attempted_change": false
         },
         {
           "date": "2027-01-02",
           "status": "unavailable",
-          "price_eur": null,
+          "price_eur": 184,
           "attempted_change": false
         },
         {
